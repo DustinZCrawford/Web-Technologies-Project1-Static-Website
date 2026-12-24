@@ -1,6 +1,10 @@
 # Madison Private Equity Collective Website
 
-A five-page static website for the Madison Private Equity Collective (MPEC), a student club at James Madison University. Built as Project 1 for IT 301.
+A five-page static concept website for the Madison Private Equity Collective (MPEC), a student club at James Madison University. Built as Project 1 for IT 301.
+
+**Live site:** [dustinzcrawford.github.io/Web-Technologies-Project1-Static-Website](https://dustinzcrawford.github.io/Web-Technologies-Project1-Static-Website/)
+
+> **Note:** This is a concept website made for a class project, not an official club site. Do not take the information on it as fact, including the names, roles, events and contact details.
 
 ## Pages
 
@@ -21,7 +25,7 @@ Every page shares the same header navigation and footer.
 
 ## Run it
 
-Download or clone the repository and open `index.html` in a browser. There is nothing to install.
+Visit the live site above, or download the repository and open `index.html` in a browser. There is nothing to install.
 
 ## Files
 
